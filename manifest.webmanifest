@@ -1,7 +1,7 @@
 {
-  "name": "Agenda de Celia",
-  "short_name": "Agenda Celia",
-  "description": "Agenda de pendientes con semáforo · CGACCE · INECC",
+  "name": "Turnos",
+  "short_name": "Turnos",
+  "description": "Turnos y pendientes con semáforo · CGACCE · INECC",
   "lang": "es-MX",
   "start_url": "./",
   "scope": "./",
